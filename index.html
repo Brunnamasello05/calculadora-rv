@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planilha de Cálculo RV Dinâmica</title>
+    <style>
+        :root {
+            --cor-principal: #E5007D;
+            --cor-secundaria: #000000;
+            --cor-texto-claro: #ffffff;
+            --cor-fundo: #ffffff;
+            --cor-linha-par: #f0f0f0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-secundaria);
+            margin: 20px;
+        }
+        main {
+            background-color: var(--cor-texto-claro);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+        h1 {
+            text-align: center;
+            color: var(--cor-secundaria);
+        }
+        #adicionar-expert {
+            display: block;
+            margin: 20px 0;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: var(--cor-principal);
+            color: var(--cor-texto-claro);
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+        }
+        #adicionar-expert:hover {
+            background-color: #c7006a;
+        }
+        #tabela-resultados {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        #tabela-resultados th, #tabela-resultados td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        #tabela-resultados th {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto-claro);
+            font-weight: normal;
+        }
+        #tabela-resultados tr:nth-child(even) {
+            background-color: var(--cor-linha-par);
+        }
+        #tabela-resultados input {
+            width: 80px;
+            border: none;
+            background-color: transparent;
+            text-align: center;
+            font-size: 12px;
+        }
+        .output-field {
+            font-weight: bold;
+            color: var(--cor-secundaria);
+        }
+        .output-total {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto-claro);
+            font-weight: bold;
+        }
+        .remover-linha {
+            cursor: pointer;
+            color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <h1>🚀 Planilha de Cálculo RV</h1>
+        <button id="adicionar-expert">Adicionar um Novo Expert</button>
+        <table id="tabela-resultados">
+            <thead>
+                <tr>
+                    <th>Expert</th>
+                    <th>Atendidas</th>
+                    <th>Elegíveis</th>
+                    <th>Retidos</th>
+                    <th>% Retenção</th>
+                    <th>Canceladas</th>
+                    <th>% Cancelamento</th>
+                    <th>Rechamada %</th>
+                    <th>Ticket R$</th>
+                    <th>TOTAL RV</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </main>
+
+    <script src="calculadora.js"></script>
+</body>
+</html>
